@@ -1,0 +1,56 @@
+{
+ "PHARMACY": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "NIGHT_CLINIC": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "ER": {
+  "status": "ok",
+  "count": 531,
+  "dropped_bad_coords": 0,
+  "mode": "all",
+  "sec": 3
+ },
+ "AED": {
+  "status": "ok",
+  "count": 64639,
+  "dropped_bad_coords": 0,
+  "mode": "grid",
+  "sec": 340
+ },
+ "VET": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "EV": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "H2": {
+  "status": "ok",
+  "count": 221,
+  "dropped_bad_coords": 29,
+  "mode": "all",
+  "sec": 130
+ },
+ "PARKING": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "CIVIL_SHELTER": {
+  "status": "failed",
+  "error": "Remote end closed connection without response",
+  "kept_previous": true
+ },
+ "HOLIDAYS": {
+  "status": "ok"
+ }
+}

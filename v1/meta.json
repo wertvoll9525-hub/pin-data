@@ -1,0 +1,59 @@
+{
+ "cats": {
+  "PHARMACY": {
+   "mode": "grid",
+   "count": 25423,
+   "source": "국립중앙의료원",
+   "asOf": "2026-12-07"
+  },
+  "NIGHT_CLINIC": {
+   "mode": "grid",
+   "count": 22724,
+   "source": "국립중앙의료원",
+   "asOf": "2026-12-07"
+  },
+  "ER": {
+   "mode": "all",
+   "count": 531,
+   "source": "국립중앙의료원",
+   "asOf": "2026-12-21"
+  },
+  "AED": {
+   "mode": "grid",
+   "count": 64639,
+   "source": "국립중앙의료원",
+   "asOf": "2026-12-21"
+  },
+  "VET": {
+   "mode": "grid",
+   "count": 5266,
+   "source": "행정안전부",
+   "asOf": "2026-12-07"
+  },
+  "EV": {
+   "mode": "grid",
+   "count": 93146,
+   "source": "한국환경공단",
+   "asOf": "2026-12-14"
+  },
+  "H2": {
+   "mode": "all",
+   "count": 221,
+   "source": "한국석유관리원",
+   "asOf": "2026-12-21"
+  },
+  "PARKING": {
+   "mode": "grid",
+   "count": 13818,
+   "source": "한국교통안전공단",
+   "asOf": "2026-12-14"
+  },
+  "CIVIL_SHELTER": {
+   "mode": "grid",
+   "count": 17245,
+   "source": "행정안전부",
+   "asOf": "2026-12-07"
+  }
+ },
+ "generated": "2026-12-21T07:28:23+09:00"
+}
